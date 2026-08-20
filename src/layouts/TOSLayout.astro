@@ -1,0 +1,13 @@
+---
+import Layout from "./Layout.astro";
+import Logo from "../components/Logo.astro"
+---
+
+<Layout>
+	<main class="max-w-3xl mx-auto max-lg:px-8">
+		<Logo />
+		<div class="prose lg:prose-xl mb-16">
+			<slot />
+		</div>
+	</main>
+</Layout>
